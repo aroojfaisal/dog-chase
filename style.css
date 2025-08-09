@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: whitesmoke;
+}
+/* .score {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-size: larger;
+} */
+/* .alag {
+  font-family: sans-serif;
+  font-weight: 800;
+  font-size: larger;
+}
+.go {
+  display: flex;
+
+  align-items: center;
+  background-color: antiquewhite;
+  color: rebeccapurple;
+  margin-top: 0; */
+/* } */
+.score {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-size: larger;
+}
+.alag {
+  font-size: xx-large;
+  font-weight: 700;
+  font-family: sans-serif;
+}
+.go {
+  display: flex;
+  align-items: center; /* vertical center */
+  gap: 1rem; /* space between text */
+  background-color: antiquewhite;
+  color: rebeccapurple;
+  margin-top: 0;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 40px;
+  text-align: center;
+  padding: 1rem 3rem;
+  border: 2px solid rebeccapurple;
+}
+
+.go .alag,
+.go .score {
+  margin: 0; /* remove default h1 margin */
+  /* match line height */
+}
+
+.containero {
+  overflow: hidden;
+  width: 80%;
+  height: 50%;
+  padding: 10rem 10rem;
+  position: relative;
+  margin: auto;
+  border: 1px solid grey;
+  background-color: antiquewhite;
+  border: 5px solid rebeccapurple;
+  border-radius: 20px;
+}
+h1 {
+  text-align: center;
+  color: antiquewhite;
+  font-family: "Rubik Bubbles", system-ui;
+  font-weight: 400;
+}
+
+.heading {
+  background-color: rgba(102, 51, 153, 0.9);
+  padding: 1rem 0;
+  margin-top: 10px;
+  margin-bottom: 60px;
+
+  color: antiquewhite;
+}
+.dino {
+  width: 30px;
+  height: 20px;
+  padding: 2rem;
+  position: absolute;
+  bottom: 30%;
+  left: 50px;
+
+  /* background-color: antiquewhite; */
+}
+.gameOver {
+  position: absolute;
+  top: 5%;
+  left: 40%;
+}
+.gayab {
+  display: none;
+}
+
+.obstacleAni {
+  width: 80px;
+  height: 70px;
+  position: absolute;
+  bottom: 13%;
+  right: -50px;
+
+  animation: left 2s linear infinite;
+}
+
+@keyframes left {
+  0% {
+    right: -25px;
+  }
+  100% {
+    right: 100%;
+  }
+}
+.animateDino {
+  animation: dino 0.9s linear;
+}
+@keyframes dino {
+  0% {
+    bottom: 34%;
+  }
+  50% {
+    bottom: 290px;
+    left: 100px;
+  }
+  100% {
+    bottom: 34%;
+    left: 100px;
+  }
+}
