@@ -2,56 +2,37 @@
   margin: 0;
   padding: 0;
 }
-body {
-  background-color: whitesmoke;
-}
-/* .score {
-  font-family: "Press Start 2P", system-ui;
-  font-weight: 400;
-  font-size: larger;
-} */
-/* .alag {
-  font-family: sans-serif;
-  font-weight: 800;
-  font-size: larger;
-}
-.go {
-  display: flex;
 
-  align-items: center;
-  background-color: antiquewhite;
-  color: rebeccapurple;
-  margin-top: 0; */
-/* } */
 .score {
   font-family: "Press Start 2P", system-ui;
   font-weight: 400;
   font-size: larger;
+  text-align: center;
+  position: absolute;
+  right: 10px;
+  top: 13px;
 }
 .alag {
   font-size: xx-large;
   font-weight: 700;
   font-family: sans-serif;
+  position: absolute;
+  right: 50px;
+  top: 0;
 }
 .go {
   display: flex;
-  align-items: center; /* vertical center */
-  gap: 1rem; /* space between text */
+  align-items: center;
+  gap: 1rem;
   background-color: antiquewhite;
   color: rebeccapurple;
   margin-top: 0;
   width: 50%;
-  margin: auto;
-  margin-bottom: 40px;
-  text-align: center;
-  padding: 1rem 3rem;
-  border: 2px solid rebeccapurple;
 }
 
 .go .alag,
 .go .score {
-  margin: 0; /* remove default h1 margin */
-  /* match line height */
+  margin: 0;
 }
 
 .containero {
@@ -78,7 +59,7 @@ h1 {
   padding: 1rem 0;
   margin-top: 10px;
   margin-bottom: 60px;
-
+  border: 5px solid antiquewhite;
   color: antiquewhite;
 }
 .dino {
@@ -88,8 +69,6 @@ h1 {
   position: absolute;
   bottom: 30%;
   left: 50px;
-
-  /* background-color: antiquewhite; */
 }
 .gameOver {
   position: absolute;

@@ -1,11 +1,11 @@
 prompt(
-  "ARE YOU READY?🤭🤭 ..... INSTRUCTIONS:  1)-Press SPACE to jump  2)-Press R key to start again"
+  "A R E   Y O U   R E A D Y?🤭🤭    INSTRUCTIONS:  1)-Press SPACE to jump   2)-Press R key to start again"
 );
 
 let dino = document.querySelector(".dino");
-
+let count = 0;
 let gameOver = document.querySelector(".gameOver");
-
+let increaser = document.querySelector(".score");
 let obstacle = document.querySelector(".obstacle");
 let body = document.body;
 let gameRunning = true;
@@ -52,5 +52,14 @@ document.addEventListener("keyup", (e) => {
 
     gameOver.classList.add("gayab");
     obstacle.classList.add("obstacleAni");
+  }
+});
+window.addEventListener("keyup", (e) => {
+  if (e.keyCode == 32) {
+    count += 2;
+    increaser.innerHTML = count;
+  } else if (e.keyCode == 82 || e.key == "r") {
+    count = 0;
+    increaser.innerHTML = count;
   }
 });
